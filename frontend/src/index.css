@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  outline-color: theme('colors.amber.500');
+}
+
+::selection {
+  background-color: theme('colors.amber.400');
+  color: theme('colors.ink.950');
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: theme('colors.mist.300');
+  border-radius: 999px;
+}
